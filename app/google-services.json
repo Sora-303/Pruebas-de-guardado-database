@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1073611384336",
+    "firebase_url": "https://pruebasdatabase-f9f22-default-rtdb.firebaseio.com",
+    "project_id": "pruebasdatabase-f9f22",
+    "storage_bucket": "pruebasdatabase-f9f22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073611384336:android:dd5f7bf905b2bb87cc4c95",
+        "android_client_info": {
+          "package_name": "com.example.pruebasdatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQCN3WxqcTTA_Y-ZcoIJzFq1Yl9QFssUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
