@@ -124,4 +124,17 @@
             android:layout_marginStart="8dp"/>
     </LinearLayout>
 
+    <TextView
+        android:id="@+id/tvProductos"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Productos aparecerán aquí..."
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:textColor="#000000"
+        app:layout_constraintTop_toBottomOf="@id/buttonsRow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
 </androidx.constraintlayout.widget.ConstraintLayout>

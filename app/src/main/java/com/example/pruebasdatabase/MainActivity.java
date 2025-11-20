@@ -11,6 +11,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.example.pruebasdatabase.Models.Producto;
 import com.example.pruebasdatabase.databinding.ActivityMainBinding;
+import com.google.firebase.database.DataSnapshot;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 
@@ -64,5 +65,30 @@ public class MainActivity extends AppCompatActivity {
 
             }
         });
+
+        // VER PRODUCTOS
+        binding.btnVer.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                mDatabase.get().addOnCompleteListener(task -> {
+                    if (task.isSuccessful()) {
+                        StringBuilder builder = new StringBuilder();
+                        for (DataSnapshot snapshot : task.getResult().getChildren()) {
+                            Producto producto = snapshot.getValue(Producto.class);
+                            if (producto != null) {
+                                builder.append("Nombre: ").append(producto.getNombre()).append("\n")
+                                        .append("Precio: ").append(producto.getPrecio()).append("\n")
+                                        .append("Descripción: ").append(producto.getDescripcion()).append("\n\n");
+                            }
+                        }
+                        binding.tvProductos.setText(builder.toString());
+                    } else {
+                        binding.tvProductos.setText("Error al leer productos.");
+                    }
+                });
+            }
+        });
     }
+
+
 }
